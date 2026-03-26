@@ -2,12 +2,12 @@ public class HelloWorld {
     public static void main(String[] args) {
         if (args.length > 0) {
             System.out.print("Hello");
-            for (int i = 0; i < args.length; i++) {
-                System.out.print(" " + args[i]);
+            for (String arg : args) {
+                System.out.print(" " + arg);
             }
-            System.out.println();
+            System.out.println("!");
         } else {
-            System.out.println("Hello World");
+            System.out.println("Hello, World!");
         }
     }
 }
